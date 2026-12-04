@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,o as n,s as r}from"./blocks-pnlFhLzT.js";import{n as i,r as a}from"./lib-ouL6m4Iq.js";import{t as o}from"./jsx-runtime-MKhVqBIO.js";import{n as s,r as c,t as l}from"./Header.stories-Ban5gACH.js";function u(e){let r={a:`a`,br:`br`,h1:`h1`,h2:`h2`,h3:`h3`,h4:`h4`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...a(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(n,{of:s}),`
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,o as n,s as r}from"./blocks-CUzB_M8u.js";import{i,r as a,t as o}from"./jsx-runtime-C8tZuyJP.js";import{n as s,r as c,t as l}from"./Header.stories-BE-MUiMA.js";function u(e){let r={a:`a`,br:`br`,h1:`h1`,h2:`h2`,h3:`h3`,h4:`h4`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...i(),...e.components};return(0,f.jsxs)(f.Fragment,{children:[(0,f.jsx)(n,{of:s}),`
 `,(0,f.jsx)(r.h1,{id:`header`,children:`Header`}),`
 `,(0,f.jsxs)(r.p,{children:[`The Required Header establishes `,(0,f.jsx)(r.a,{href:`https://brand.illinois.edu/`,rel:`nofollow`,children:`Illinois branding`}),` and provides consistent navigation across websites. All color variables described in this documentation can be found within the collection of `,(0,f.jsx)(r.a,{href:`https://web.brand.illinois.edu/`,rel:`nofollow`,children:`hosted brand assets`}),` also known as a content delivery network (CDN).
 Any additions or subtractions to what is outlined here will be considered non-compliant to the Illinois brand unless your customizations have been officially approved by email to branding@illinois.edu.`]}),`
@@ -17,8 +17,8 @@ Any additions or subtractions to what is outlined here will be considered non-co
 `]}),`
 `,(0,f.jsx)(r.h2,{id:`13-the-top-stripe`,children:`1.3 The top stripe`}),`
 `,(0,f.jsx)(r.p,{children:`The top stripe is il-orange, 8px thick, and runs the full width of the viewport.`}),`
-`,(0,f.jsx)(r.h2,{id:`14-header-components`,children:`1.4 Header components`}),`
-`,(0,f.jsx)(r.p,{children:`There are five header components below the top stripe. This section is always positioned in the center of the screen, with a maximum width and height of 1140px and 137px, respectively. Clockwise from the top-left corner, this section contains:`}),`
+`,(0,f.jsx)(r.h2,{id:`14-header-elements`,children:`1.4 Header Elements`}),`
+`,(0,f.jsx)(r.p,{children:`There are five header elements below the top stripe. This section is always positioned in the center of the screen, with a maximum width and height of 1140px and 137px, respectively. Clockwise from the top-left corner, this section contains:`}),`
 `,(0,f.jsxs)(r.ul,{children:[`
 `,(0,f.jsx)(r.li,{children:`Branding`}),`
 `,(0,f.jsx)(r.li,{children:`Feature links`}),`
@@ -27,8 +27,8 @@ Any additions or subtractions to what is outlined here will be considered non-co
 `,(0,f.jsx)(r.li,{children:`The primary unit name`}),`
 `]}),`
 `,(0,f.jsx)(r.h3,{id:`141-branding`,children:`1.4.1 Branding`}),`
-`,(0,f.jsx)(r.p,{children:`The branding component is in the top-left corner of the header.
-The branding component has two distinct but connected parts that link to the university homepage, illinois.edu:`}),`
+`,(0,f.jsx)(r.p,{children:`The branding element is in the top-left corner of the header.
+The branding element has two distinct but connected parts that link to the university homepage, illinois.edu:`}),`
 `,(0,f.jsxs)(r.ul,{children:[`
 `,(0,f.jsx)(r.li,{children:`The Block I`}),`
 `,(0,f.jsx)(r.li,{children:`The university name`}),`
@@ -74,4 +74,4 @@ The button is 60px wide and 42px tall with a right border-radius of .25em. The t
 `,(0,f.jsx)(`br`,{}),(0,f.jsx)(r.strong,{children:`Position:`}),` Aligns to the left edge of the Branding Block I above it, no less than 40px away from the left edge of the viewport. It starts 16px below the blue Block I box.
 `,(0,f.jsx)(`br`,{}),` `,(0,f.jsx)(r.strong,{children:`--- Modifications ---`}),(0,f.jsx)(`br`,{}),`
 `,(0,f.jsx)(r.strong,{children:`On Hover:`}),` The color becomes il-Altgeld and the text is underlined.
-`,(0,f.jsx)(`br`,{}),(0,f.jsx)(r.strong,{children:(0,f.jsx)(r.strong,{children:`On Focus:`})}),` An il-blue 4px bottom border is added and the background becomes il-arches-90.`]})]})}function d(e={}){let{wrapper:t}={...a(),...e.components};return t?(0,f.jsx)(t,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=o(),i(),r(),c()})))()}p();export{d as default};
+`,(0,f.jsx)(`br`,{}),(0,f.jsx)(r.strong,{children:(0,f.jsx)(r.strong,{children:`On Focus:`})}),` An il-blue 4px bottom border is added and the background becomes il-arches-90.`]})]})}function d(e={}){let{wrapper:t}={...i(),...e.components};return t?(0,f.jsx)(t,{...e,children:(0,f.jsx)(u,{...e})}):u(e)}var f;function p(){return(p=e((()=>{f=o(),a(),r(),c()})))()}p();export{d as default};
