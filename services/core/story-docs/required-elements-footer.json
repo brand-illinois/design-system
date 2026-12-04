@@ -1,0 +1,17 @@
+{
+  "components": {
+    "required-elements-footer": {
+      "id": "required-elements-footer",
+      "name": "Footer",
+      "path": "./src/Required Elements/footer/footer.stories.ts",
+      "stories": {
+        "required-elements-footer--default": {
+          "id": "required-elements-footer--default",
+          "name": "Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

@@ -1,0 +1,22 @@
+{
+  "components": {
+    "required-elements-header-menu": {
+      "id": "required-elements-header-menu",
+      "name": "Header Menu",
+      "path": "./src/Required Elements/headermenu/HeaderMenu.stories.ts",
+      "stories": {
+        "required-elements-header-menu--default": {
+          "id": "required-elements-header-menu--default",
+          "name": "Default",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "required-elements-header-menu--mega-menu": {
+          "id": "required-elements-header-menu--mega-menu",
+          "name": "Mega Menu",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}

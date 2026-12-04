@@ -1,0 +1,27 @@
+{
+  "components": {
+    "components-button": {
+      "id": "components-button",
+      "name": "Button",
+      "path": "./src/components/button/Button.stories.ts",
+      "stories": {
+        "components-button--primary": {
+          "id": "components-button--primary",
+          "name": "Primary",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-button--secondary": {
+          "id": "components-button--secondary",
+          "name": "Secondary",
+          "warning": "No static snippet: `meta.component` is not set."
+        },
+        "components-button--tertiary": {
+          "id": "components-button--tertiary",
+          "name": "Tertiary",
+          "warning": "No static snippet: `meta.component` is not set."
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
