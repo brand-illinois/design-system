@@ -12,6 +12,6 @@ const config: StorybookConfig = {
     "@storybook/addon-docs"
       ],
   "framework": "@storybook/web-components-vite",
-  storySorts: [{ order: ["How-to-use-this-Guide", "Changelog", "Required Elements", ["Header"], ["Footer"], "Components", ["Button"]] }]
+  storySorts: [{ order: ["How-to-use-this-Guide", "Changelog", "Required Elements", ["Header"], ["Footer"], "Components", ["Header Menu"], ["Button"]] }]
 };
 export default config;
