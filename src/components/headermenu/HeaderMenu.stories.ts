@@ -4,7 +4,7 @@ import type {HeaderMenuProps } from './headermenu';
 
 
 const meta = {
-  title: 'Required Elements/Header Menu',
+  title: 'Components/Header Menu',
   render: HeaderMenu,
   args: {
     section1label: 'Sample Section 1',
