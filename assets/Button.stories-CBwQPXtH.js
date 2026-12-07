@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./runtime-w75B0lPS.js";import{h as r,y as i}from"./iframe-Dn1AAgfA.js";var a;function o(){return(o=e((()=>{r(),a=({backgroundColor:e,fillColor:t,colorTheme:n,label:r,onClick:a})=>i`
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{n as t,t as n}from"./runtime-w75B0lPS.js";import{h as r,y as i}from"./iframe-DqARPjQE.js";var a;function o(){return(o=e((()=>{r(),a=({backgroundColor:e,fillColor:t,colorTheme:n,label:r,onClick:a})=>i`
   <div style="background-color: var(${e})">
     <button
       type="button"
