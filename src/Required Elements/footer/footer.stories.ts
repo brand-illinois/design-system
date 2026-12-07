@@ -1,17 +1,17 @@
 import type { Meta, StoryObj } from '@storybook/web-components';
 import { Footer } from './footer';
+import type { FooterProps } from './footer';
 
 
 
-const meta: Meta = {
+const meta = {
   title: 'Required Elements/Footer',
-  render: (args) => Footer(args),
+  render: Footer,
   args: {
     primaryUnit: 'Sample Parent Unit',
     primaryUnitLink: 'https://stratcom.illinois.edu/',
     siteName: 'Sample Site Name',
     siteNameLink: 'https://brand.illinois.edu/',
-    search: true,
     cta1: true,
     cta2: true,
     cta3: true,
@@ -26,11 +26,11 @@ const meta: Meta = {
     column3: true,
     column4: true
   },
-};
+} satisfies Meta<FooterProps>;
 
 export default meta;
 
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<FooterProps>;
 
 export const Default: Story = {};
 

@@ -20,7 +20,7 @@ export interface HeaderMenuProps {
   section4Link?: string;
   children4label?: string;
   children4Link?: string;
-  noLandingPages?: boolean;
+  LandingPages?: boolean;
   MegaMenu?: boolean;
 }
 

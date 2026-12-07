@@ -1,10 +1,11 @@
 import type { Meta, StoryObj } from '@storybook/web-components';
 import { HeaderMenu } from './headermenu';
+import type {HeaderMenuProps } from './headermenu';
 
 
-const meta: Meta = {
+const meta = {
   title: 'Required Elements/Header Menu',
-  render: (args) => HeaderMenu(args),
+  render: HeaderMenu,
   args: {
     section1label: 'Sample Section 1',
     section1Link: 'https://stratcom.illinois.edu/',
@@ -22,14 +23,14 @@ const meta: Meta = {
     section4Link: 'https://stratcom.illinois.edu/',
     children4label: 'Sample Child 4',
     children4Link: 'https://stratcom.illinois.edu/',
-    noLandingPages: false,
+    LandingPages: true,
     MegaMenu: false,
   },
-};
+} satisfies Meta<HeaderMenuProps>;
 
 export default meta;
 
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<HeaderMenuProps>;
 
 export const Default: Story = {};
 

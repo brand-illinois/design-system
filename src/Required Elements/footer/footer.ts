@@ -8,15 +8,20 @@ export interface FooterProps {
   primaryUnitLink: string;
   siteName: string;
   siteNameLink: string;
-  cta?: boolean;
+  cta1: boolean;
+  cta2: boolean;
+  cta3: boolean;
   ctaSlotName1?: string;
   ctaSlotLink1?: string;
   ctaSlotName2?: string;
   ctaSlotLink2?: string;
   ctaSlotName3?: string;
   ctaSlotLink3?: string;
-  partnerLogo: boolean;
-  partnerLogoURL: string;
+  column1?: boolean;
+  column2?: boolean;
+  column3?: boolean;
+  column4?: boolean;
+
 }
 
 export const Footer = ({

@@ -1,10 +1,10 @@
 import type { Meta, StoryObj } from '@storybook/web-components';
 import { Header } from './header';
+import type { HeaderProps } from './header';
 
-
-const meta: Meta = {
+const meta = {
   title: 'Required Elements/Header',
-  render: (args) => Header(args),
+  render: Header,
   args: {
     primaryUnit: 'Sample Parent Unit',
     primaryUnitLink: 'https://stratcom.illinois.edu/',
@@ -19,11 +19,11 @@ const meta: Meta = {
     utilitySlotName3: 'Give',
     utilitySlotLink3: '/give',
   },
-};
+} satisfies Meta<HeaderProps>;
 
 export default meta;
 
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<HeaderProps>;
 
 export const Default: Story = {};
 
